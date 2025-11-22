@@ -136,10 +136,10 @@ fun task3() {
     println("\n=== ЗАДАЧА 3 ===")
     val scanner = Scanner(System.`in`)
 
-    // Русский алфавит в порядке из задания
+
     val alphabet = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ"
 
-    // Номера символов из задания
+
     val charNumbers = mapOf(
         'А' to 21, 'Б' to 13, 'В' to 4, 'Г' to 20, 'Д' to 22,
         'Е' to 1, 'Ё' to 25, 'Ж' to 12, 'З' to 24, 'И' to 14,
@@ -170,7 +170,7 @@ fun task3() {
         return
     }
 
-    // Проверяем, что все символы ключа есть в алфавите
+
     for (char in key) {
         if (!charNumbers.containsKey(char)) {
             println("Ошибка! Символ '$char' из ключа не найден в алфавите")
@@ -178,7 +178,7 @@ fun task3() {
         }
     }
 
-    // Проверяем, что все символы текста есть в алфавите
+
     for (char in text) {
         if (!charNumbers.containsKey(char)) {
             println("Ошибка! Символ '$char' из текста не найден в алфавите")
